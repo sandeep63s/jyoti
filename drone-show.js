@@ -7,8 +7,8 @@
 (function () {
 'use strict';
 
-const DEFAULT_NAME = 'JYOTI';
-const TOP_LINE = 'SORRY';       // small line of drones written above the name (empty = none). Also ?top=<text>   // name written in drones (change with the N button)
+const DEFAULT_NAME = 'SORRY BACCHA';
+const TOP_LINE = '';            // optional small line of drones above the name (empty = none). Also ?top=<text>   // name written in drones (change with the N button)
 const LOOP = 27;                // length of the show loop in seconds
 
 /* ---------- 1. small helpers ---------- */
